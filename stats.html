@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Customer Dashboard — Stats</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/sidebar.css" />
+  </head>
+  <body>
+    <div id="sidebar-container"></div>
+
+    <main class="main-content">
+      <header class="page-header">
+        <h1>Customer Stats</h1>
+        <p>Summary and recent activity.</p>
+      </header>
+
+      <section class="card">
+        <h2>Summary</h2>
+        <ul id="summary-list">
+          <li>Total customers: <strong id="total-customers">—</strong></li>
+          <li>Most recent addition: <strong id="most-recent">—</strong></li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Recently Added (latest 5)</h2>
+        <div id="recent-list">Loading...</div>
+      </section>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/stats.js"></script>
+  </body>
+</html>

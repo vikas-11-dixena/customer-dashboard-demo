@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Customer Dashboard — Customers</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/sidebar.css" />
+  </head>
+  <body>
+    <div id="sidebar-container"></div>
+
+    <main class="main-content">
+      <header class="page-header">
+        <h1>Customer Management</h1>
+        <p>View, add and delete customers.</p>
+      </header>
+
+      <section class="card">
+        <h2>Add Customer</h2>
+        <form id="add-customer-form" class="form-inline">
+          <input id="name" placeholder="Full name" required />
+          <input id="email" placeholder="Email" type="email" required />
+          <input id="phone" placeholder="Phone (optional)" />
+          <button type="submit">Add</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Customers</h2>
+        <div id="customers-list">Loading...</div>
+      </section>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/customers.js"></script>
+  </body>
+</html>

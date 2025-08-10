@@ -1,0 +1,82 @@
+/* Basic sidebar layout */
+.sidebar {
+  height: 100%;
+  width: var(--sidebar-width);
+  background: linear-gradient(180deg, #ffffff, #fbfdff);
+  border-right: 1px solid #eef2f7;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #f2f4f7;
+}
+.brand .logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+}
+.brand h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.nav {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.nav a {
+  text-decoration: none;
+  color: #111;
+  padding: 10px 10px;
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.nav a.active {
+  background: rgba(37, 99, 235, 0.08);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.toggle-row {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.toggle-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+/* Collapsed style */
+body.sidebar-collapsed .sidebar {
+  width: 70px;
+}
+body.sidebar-collapsed .sidebar .brand h3,
+body.sidebar-collapsed .sidebar .nav a span.text {
+  display: none;
+}
+body.sidebar-collapsed .sidebar .nav a {
+  justify-content: center;
+  padding: 12px 8px;
+}
